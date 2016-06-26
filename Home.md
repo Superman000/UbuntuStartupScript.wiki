@@ -1,5 +1,13 @@
 Welcome to the UbuntuStartupScript wiki!
 
+This startup bash script performs the following functions:
+* Installs Google Chrome
+* Creates and configures a shared folder called 'SharedFolder' in the /home/ruan/Documents/ directory (This folder has read/write permissions over a Windows network)
+* Installs and configures an instance of Serviio DLNA media server (You will need to specify the shared folder created previously, or any other folder, as the location from which you want to stream media by using the Serviio GUI)
+* Installs Teamviewer
+* Updates the default download location for Transmission bit torrent client to the shared folder
+* Installs the latest version of base R along with version 0.99.902 (x64) of Rstudio
+
 Start by installing git:
 
 sudo apt-get install git
