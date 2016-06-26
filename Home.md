@@ -22,4 +22,4 @@ cd ./UbuntuStartupScript
 
 Finally, the script can be run by executing the following command:
 
-sudo bash StartupScript.sh
+bash StartupScript.sh
