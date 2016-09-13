@@ -12,11 +12,13 @@ This startup bash script performs the following functions:
 * Updates the default download location for Transmission bit torrent client to the shared folder
 * Installs the latest version of base R along with version 0.99.902 (x64) of Rstudio
 
-Start by installing git:
+**Usage instructions**
+
+Start by installing git
 
 sudo apt-get install git
 
-In order to clone the repository in your local environment, run the following command from the Ubuntu terminal:
+In order to clone the repository on your local machine, run the following command from the Ubuntu terminal:
 
 git clone https://github.com/Superman000/UbuntuStartupScript.git
 
